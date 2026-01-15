@@ -1,0 +1,24 @@
+{
+  "Type": "Controller",
+  "Date": "15012026",
+  "Time": "1200",
+  "RespCde": "00",
+  "RespMsg": "Success",
+  "AdminRight": "Y",
+  "APILock": "Y",
+  "PinLock": "Y",
+  "BioLock": "N",
+  "OutData": [
+    {
+      "Main_UserID": "Admin_1234",
+      "Main_UserPass": "qH8s2dfSSd",
+      "Api_UserID": "Harley_123",
+      "Api_UserPass": "oRn37dv0xA",
+      "Pin_1": "1234",
+      "Pin_2": "5555",
+      "Pin_3": "",
+      "Pin_4": "",
+      "Pin_5": ""
+    }
+  ]
+}
